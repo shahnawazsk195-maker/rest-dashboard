@@ -1,0 +1,26 @@
+body{
+    font-family: Arial;
+    text-align: center;
+}
+
+#userList{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.card{
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#loader{
+    font-size: 18px;
+    color: blue;
+}
+
+#error{
+    color: red;
+}
